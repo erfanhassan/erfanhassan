@@ -1,118 +1,30 @@
-<div align="center">
+# Hi, I'm Erfan Hassan 👋
 
-# 🚀 erfanhassan
+I build **AI agents**, **self-hosted developer tools**, and **full-stack automation platforms**.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/erfanhassan/erfanhassan?style=for-the-badge&logo=github)](https://github.com/erfanhassan/erfanhassan/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/erfanhassan/erfanhassan?style=for-the-badge&logo=github)](https://github.com/erfanhassan/erfanhassan/network/members)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
-[![Language](https://img.shields.io/badge/Language-TypeScript-informational?style=for-the-badge)](https://github.com/erfanhassan/erfanhassan)
+## 🚀 Featured Projects
 
-<p align="center">
-  <strong>Hi this is Erfan here building digital experience for global brands.  — Built for speed, modularity, and high-converting performance.</strong>
-</p>
-
-[✨ Key Features](#-key-features) • [🛠️ Architecture](#️-tech-stack--architecture) • [📦 Quickstart](#-quickstart--installation) • [📁 Structure](#-project-structure) • [🤝 Contributing](#-contributing) • [📄 License](#-license)
-
----
-
-</div>
-
-## 🌟 Why This Exists
-
-Modern digital systems and developer workflows demand seamless ergonomics, deterministic stability, and high performance. **erfanhassan** is engineered from the ground up to eliminate operational friction and deliver a streamlined, production-grade foundation.
-
-Whether deployed locally or running across cloud environments, it ensures uncompromising speed, clean abstractions, and rapid developer onboarding.
-
----
-
-## ✨ Key Features
-
-- **⚡ High-Throughput & Low Latency**: Optimized execution pipelines designed for maximum responsiveness.
-- **🛡️ Enterprise Architecture**: Modular codebase following industry best practices and strict type safety.
-- **🔌 Plug-and-Play Extensibility**: Clean abstractions and separation of concerns for rapid feature integration.
-- **📊 Comprehensive Observability**: Built-in structured logging, health probes, and diagnostic workflows.
-- **🎨 Modern Developer Experience**: Intuitive interface with standardized scripts for building, testing, and shipping.
-
----
-
-## 🛠️ Tech Stack & Architecture
-
-| Component | Technology / Framework | Details |
+| Project | What It Does | Stack |
 | :--- | :--- | :--- |
-| **Core Runtime** | `Node.js (v18+) & npm / pnpm / yarn` | High efficiency execution layer |
-| **Language** | `TypeScript` | Type-safe, modern semantics |
-| **Architecture** | Modular Clean Architecture | Decoupled services, routers & handlers |
-| **Packaging** | Standard Manifests | Deterministic dependency lock |
-| **CI / Quality** | Automated Linting & Tests | Production-ready reliability |
+| [**Omnigate.ai**](https://github.com/erfanhassan/Omnigate.ai) | Privacy-first, self-hosted LLM API gateway & local proxy for tracking token usage | Node.js, Docker, CLI |
+| [**WeAutomate**](https://github.com/erfanhassan/weautomate) | Enterprise AI workflow automation platform with interactive 3D visualizations | Next.js, React, TypeScript |
+| [**AI Outreach Dashboard (`emailing-`)**](https://github.com/erfanhassan/emailing-) | Human-in-the-loop AI cold outreach for lead scraping, verification, and campaigns | Python, DeepSeek, Sheets |
+| [**Awesome Trader**](https://github.com/erfanhassan/awesome-trader) | Algorithmic trading platform with probability model, risk engine, and React UI | Python, React, Docker |
+| [**Gaming Lounge Timer**](https://github.com/erfanhassan/Gaming-Lounge) | Zero-dependency browser-based session timer with Web Audio alerts | HTML, CSS, JavaScript |
+| [**Priyanka's Events**](https://github.com/erfanhassan/priyankas-events) | Modern event management & booking web app with GSAP/Framer Motion | Next.js, TypeScript |
 
 ---
 
-## 📦 Quickstart & Installation
+## 🌐 About This Repository (`erfanhassan/erfanhassan`)
 
-### 1. Prerequisites
-Ensure you have `Node.js (v18+) & npm / pnpm / yarn` and `git` installed on your machine.
+This repository also hosts my **Next.js Portfolio & Automated Blog** (`app/`):
+- **App Router & SEO**: Built-in `sitemap.ts`, `robots.ts`, `feed.xml`, and dynamic `opengraph-image.jpg`.
+- **Automated Blog Pipeline**: Includes `npm run generate-blog` (`scripts/generate-daily-blog.mjs`).
 
-### 2. Clone the Repository
-```bash
-git clone https://github.com/erfanhassan/erfanhassan.git
-cd erfanhassan
-```
-
-### 3. Install Dependencies
 ```bash
 npm install
-```
-
-### 4. Configure Environment
-Copy the sample environment file and configure your credentials:
-```bash
-cp .env.example .env
-```
-
-### 5. Launch the Application
-```bash
 npm run dev
 ```
 
----
-
-## 📁 Project Structure
-
-```text
-erfanhassan/
-├── .github/                  # GitHub Issue & PR templates, Workflows
-├── src/                      # Core application source code
-├── tests/                    # Unit and integration test suites
-├── .gitignore                # Stack-specific ignore rules
-├── CONTRIBUTING.md           # Community guidelines
-├── CODE_OF_CONDUCT.md        # Contributor Covenant standard
-├── LICENSE                   # Open-source MIT License
-└── README.md                 # Project documentation
-```
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check out the [Issues page](https://github.com/erfanhassan/erfanhassan/issues).
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'feat: Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-Please review our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a PR.
-
----
-
 ## 📄 License
-
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
-
----
-
-<div align="center">
-  <sub>Built with ❤️ by <a href="https://github.com/erfanhassan">erfanhassan</a> and contributors.</sub>
-</div>
+MIT License — see [`LICENSE`](LICENSE).
