@@ -2,6 +2,8 @@
 
 I build **AI agents**, **self-hosted developer tools**, and **full-stack automation platforms**.
 
+🌐 **Portfolio:** [erfanhassan.sonictch.com](https://erfanhassan.sonictch.com)
+
 ## 🚀 Featured Projects
 
 | Project | What It Does | Stack |
